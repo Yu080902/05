@@ -1,0 +1,32 @@
+body{
+    font-family: Microsoft JhengHei;
+}
+#banner{
+    background-image: linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.5)),url(../images/banner3-3.jpg);
+    height: 50vh;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+#banner >.row{
+    height: 50vh;
+}
+#content{
+    background-color: #0F172A;
+}
+#content h4{
+    color: #ddbb4a;
+}
+.row .col-lg:nth-child(1){
+    background-color: rgba(255,255,255,0.14);
+}
+.row .col-lg:nth-child(2){
+    background-color: rgba(255,255,255,0.105);
+}
+.row .col-lg:nth-child(4){
+    background-color: rgba(255,255,255,0.07);
+}
+.row .col-lg:nth-child(5){
+    background-color: rgba(255,255,255,0.035);
+}
